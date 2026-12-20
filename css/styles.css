@@ -705,3 +705,11 @@ strong, b { font-weight: 600; }
 }
 .gallery { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 820px) { .gallery { grid-template-columns: 1fr 1fr; } }
+
+/* ===== 16. Portada en escritorio: limpia, como en el móvil ===== */
+.hero::before, .hero__visual::before, .hero__visual::after { display: none; }
+.hero__photo { box-shadow: 0 0 0 1px var(--line-2), 0 30px 60px -36px rgba(17, 49, 74, .45); }
+
+/* ===== 17. Tema oscuro: piezas que usaban «bruma» clara ===== */
+[data-theme="dark"] .skills__group--core .tile { background: #17374b; border-color: #24506a; color: var(--ink); }
+[data-theme="dark"] .stage__mark { background: #17374b; color: var(--accent); }
