@@ -12,7 +12,7 @@
       seeProjects: "Ver proxectos", downloadCv: "Descargar CV (PDF)", viewProject: "Ver proxecto", visit: "Visitar a web", overview: "Ficha do proxecto", languages: "Idiomas",
       back: "Volver a proxectos", onThisPage: "Nesta páxina", expandAll: "Despregar todo", collapseAll: "Pregar todo", gallery: "Capturas",
       next: "Seguinte proxecto", close: "Pechar", notFound: "Non atopo ese proxecto.",
-      ctaTitle: "Encaixa o meu perfil no teu equipo?", ctaText: "Teño dispoñibilidade inmediata. Escríbeme e cóntoche máis sobre este proxecto.",
+      ctaTitle: "Encaixa o meu perfil no teu equipo?", ctaText: "Encantarame contarche máis sobre este proxecto. Escríbeme e falámolo.",
       core: "Stack principal", sec: { about: "Que é", role: "O meu papel", features: "Características", steps: "Como funciona", decisions: "Decisións técnicas", stack: "Ficha técnica", milestones: "Fitos", learnings: "Que aprendín", press: "Na prensa" },
       state: { done: "Feito", progress: "En curso", todo: "Pendente" },
       openMenu: "Abrir menú", closeMenu: "Pechar menú", toDark: "Cambiar a tema escuro", toLight: "Cambiar a tema claro", language: "Idioma"
@@ -24,7 +24,7 @@
       seeProjects: "Ver proyectos", downloadCv: "Descargar CV (PDF)", viewProject: "Ver proyecto", visit: "Visitar la web", overview: "Ficha del proyecto", languages: "Idiomas",
       back: "Volver a proyectos", onThisPage: "En esta página", expandAll: "Desplegar todo", collapseAll: "Plegar todo", gallery: "Capturas",
       next: "Siguiente proyecto", close: "Cerrar", notFound: "No encuentro ese proyecto.",
-      ctaTitle: "¿Encaja mi perfil en tu equipo?", ctaText: "Tengo disponibilidad inmediata. Escríbeme y te cuento más sobre este proyecto.",
+      ctaTitle: "¿Encaja mi perfil en tu equipo?", ctaText: "Me encantará contarte más sobre este proyecto. Escríbeme y lo hablamos.",
       core: "Stack principal", sec: { about: "Qué es", role: "Mi papel", features: "Características", steps: "Cómo funciona", decisions: "Decisiones técnicas", stack: "Ficha técnica", milestones: "Hitos", learnings: "Qué he aprendido", press: "En prensa" },
       state: { done: "Hecho", progress: "En curso", todo: "Pendiente" },
       openMenu: "Abrir menú", closeMenu: "Cerrar menú", toDark: "Cambiar a tema oscuro", toLight: "Cambiar a tema claro", language: "Idioma"
@@ -36,7 +36,7 @@
       seeProjects: "See projects", downloadCv: "Download CV (PDF)", viewProject: "View project", visit: "Visit website", overview: "Project overview", languages: "Languages",
       back: "Back to projects", onThisPage: "On this page", expandAll: "Expand all", collapseAll: "Collapse all", gallery: "Screenshots",
       next: "Next project", close: "Close", notFound: "I can't find that project.",
-      ctaTitle: "Does my profile fit your team?", ctaText: "I'm available immediately. Write to me and I'll tell you more about this project.",
+      ctaTitle: "Does my profile fit your team?", ctaText: "I'd love to tell you more about this project. Drop me a line and let's talk.",
       core: "Core stack", sec: { about: "What it is", role: "My role", features: "Features", steps: "How it works", decisions: "Technical decisions", stack: "Tech stack", milestones: "Milestones", learnings: "What I learned", press: "In the press" },
       state: { done: "Done", progress: "In progress", todo: "To do" },
       openMenu: "Open menu", closeMenu: "Close menu", toDark: "Switch to dark theme", toLight: "Switch to light theme", language: "Language"
@@ -47,17 +47,17 @@
   // Textos de trayectoria, contacto y formulario.
   const UI_MORE = {
     gl: {
-      more: "Ver máis", presLink: "Ler a miña presentación completa", presEyebrow: "Presentación", backAbout: "Volver a Sobre min", summaryTitle: "En resumo", ctaTextTrail: "Teño dispoñibilidade inmediata. Escríbeme e falamos.", backTrail: "Volver á traxectoria", nextTrail: "Seguinte", writeMe: "Escríbeme",
+      more: "Ver máis", presLink: "Ler a miña presentación completa", presEyebrow: "Presentación", backAbout: "Volver a Sobre min", summaryTitle: "En resumo", ctaTextTrail: "Encantarame coñecerte e contarche máis. Escríbeme e falámolo.", backTrail: "Volver á traxectoria", nextTrail: "Seguinte", writeMe: "Escríbeme",
       draft: "Pendente", draftNote: "Modo borrador: as seccións con borde descontinuo só se ven aquí, ata que as completemos.",
       copyEmail: "Copiar email", copied: "Copiado"
     },
     es: {
-      more: "Ver más", presLink: "Leer mi presentación completa", presEyebrow: "Presentación", backAbout: "Volver a Sobre mí", summaryTitle: "En resumen", ctaTextTrail: "Tengo disponibilidad inmediata. Escríbeme y hablamos.", backTrail: "Volver a trayectoria", nextTrail: "Siguiente", writeMe: "Escríbeme",
+      more: "Ver más", presLink: "Leer mi presentación completa", presEyebrow: "Presentación", backAbout: "Volver a Sobre mí", summaryTitle: "En resumen", ctaTextTrail: "Me encantará conocerte y contarte más. Escríbeme y lo hablamos.", backTrail: "Volver a trayectoria", nextTrail: "Siguiente", writeMe: "Escríbeme",
       draft: "Pendiente", draftNote: "Modo borrador: las secciones con borde discontinuo solo se ven aquí, hasta que las completemos.",
       copyEmail: "Copiar email", copied: "Copiado"
     },
     en: {
-      more: "Read more", presLink: "Read my full introduction", presEyebrow: "Introduction", backAbout: "Back to About me", summaryTitle: "In short", ctaTextTrail: "I'm available immediately. Write to me and let's talk.", backTrail: "Back to background", nextTrail: "Next", writeMe: "Write to me",
+      more: "Read more", presLink: "Read my full introduction", presEyebrow: "Introduction", backAbout: "Back to About me", summaryTitle: "In short", ctaTextTrail: "I'd love to meet you and tell you more. Drop me a line and let's talk.", backTrail: "Back to background", nextTrail: "Next", writeMe: "Write to me",
       draft: "Pending", draftNote: "Draft mode: sections with a dashed border are only shown here until we fill them in.",
       copyEmail: "Copy email", copied: "Copied"
     }
@@ -472,10 +472,13 @@
     document.title = `${name} · ${CV.name}`;
     const sections = p.sections.filter((s) => !s.draft || draftMode);
     const next = all[(all.findIndex((x) => x.slug === p.slug) + 1) % all.length];
+    // La galería no repite la captura que ya sale en la cabecera. Con un número impar de capturas,
+    // la primera va grande y el resto cuadra de dos en dos; con un número par, todas iguales.
+    const gallery = (p.gallery || []).filter((g) => !p.cover || g.src !== p.cover.src);
     const actions =
       (p.url ? button(p.url, ui().visit, true) : "") +
       (p.overview ? button(p.overview, ui().overview) : "") +
-      button(homeUrl("#contacto"), ui().writeMe, !p.url);
+      (p.url ? "" : button(homeUrl("#contacto"), ui().writeMe, true));
 
     root.style.cssText = accent(p);
     root.innerHTML = `
@@ -491,10 +494,7 @@
             <div class="hero__actions">${actions}</div>
             ${p.partner ? `<p class="phead__partner">${esc(t(p.partner.text))} <a href="${p.partner.url}" target="_blank" rel="noopener">${esc(t(p.partner.link))} ${icon("arrow")}</a></p>` : ""}
           </div>
-          ${p.cover ? `<figure class="window" aria-hidden="true">
-            <span class="window__bar"><i></i><i></i><i></i></span>
-            <img src="${p.cover.src}" alt="">
-          </figure>` : ""}
+          ${p.cover ? `<figure class="shot" aria-hidden="true"><img src="${p.cover.src}" alt=""></figure>` : ""}
         </div>
       </header>
 
@@ -502,14 +502,14 @@
         ${draftMode ? `<p class="draft-note">${esc(ui().draftNote)}</p>` : ""}
         ${p.figures && p.figures.length ? `<ul class="figures">${p.figures.map((f) => `<li><strong>${esc(f.value)}</strong><span>${esc(t(f.label))}</span></li>`).join("")}</ul>` : ""}
 
-        ${p.gallery && p.gallery.length ? `
+        ${gallery.length ? `
         <section class="gallery" aria-label="${esc(ui().gallery)}">
-          ${p.gallery.map((g, i) => `<button type="button" class="gallery__item" data-full="${g.src}" data-alt="${esc(t(g.alt))}"${i === 0 ? ' data-wide' : ""}>
+          ${gallery.map((g, i) => `<button type="button" class="gallery__item" data-full="${g.src}" data-alt="${esc(t(g.alt))}"${i === 0 && gallery.length % 2 ? ' data-wide' : ""}>
             <img src="${g.mini}" alt="${esc(t(g.alt))}" loading="lazy"></button>`).join("")}
         </section>` : ""}
 
         <nav class="toc" aria-label="${esc(ui().onThisPage)}">
-          ${sections.map((s) => `<a href="${location.pathname}${location.search}#${s.id}" data-open="${s.id}"${s.draft ? ' class="toc__draft"' : ""}>${esc(sectionTitle(s))}</a>`).join("")}
+          <div class="toc__links">${sections.map((s) => `<a href="${location.pathname}${location.search}#${s.id}" data-open="${s.id}"${s.draft ? ' class="toc__draft"' : ""}>${esc(sectionTitle(s))}</a>`).join("")}</div>
           <button type="button" class="toc__all" id="toggle-all"></button>
         </nav>
 
@@ -545,6 +545,11 @@
       folds.forEach((f) => (f.open = target));
     });
     document.querySelectorAll("[data-open]").forEach((a) => a.addEventListener("click", () => ($(a.dataset.open).open = true)));
+    // El índice solo se difumina por la derecha cuando no cabe y se puede deslizar.
+    const links = document.querySelector(".toc__links");
+    const fade = () => links && links.classList.toggle("is-overflow", links.scrollWidth > links.clientWidth + 2);
+    fade();
+    addEventListener("resize", fade);
     sync();
 
     const box = $("lightbox");
