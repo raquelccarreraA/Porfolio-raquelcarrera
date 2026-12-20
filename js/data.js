@@ -13,9 +13,9 @@ const CV = {
   location: { gl: "A Coruña, Galicia", es: "A Coruña, Galicia", en: "A Coruña, Galicia, Spain" },
 
   summary: {
-    gl: "Constrúo aplicacións web completas con Java e Spring Boot no backend e React na interface. Creadora de toVeriAI, un produto con IA en produción. Agora especialízome en IA e Big Data.",
-    es: "Construyo aplicaciones web completas con Java y Spring Boot en el backend y React en la interfaz. Creadora de toVeriAI, un producto con IA en producción. Ahora me especializo en IA y Big Data.",
-    en: "I build complete web applications with Java and Spring Boot on the back end and React on the front end. Creator of toVeriAI, an AI product in production. Currently specializing in AI and Big Data."
+    gl: "Constrúo aplicacións web completas con Java e Spring Boot no backend e React na interface. Creadora de toVeriAI, un produto con IA en produción. Agora especialízome en IA e Big Data: axentes, sistemas RAG e datos distribuídos.",
+    es: "Construyo aplicaciones web completas con Java y Spring Boot en el backend y React en la interfaz. Creadora de toVeriAI, un producto con IA en producción. Ahora me especializo en IA y Big Data: agentes, sistemas RAG y datos distribuidos.",
+    en: "I build complete web applications with Java and Spring Boot on the back end and React on the front end. Creator of toVeriAI, an AI product in production. Currently specializing in AI and Big Data: agents, RAG systems and distributed data."
   },
 
   // Etiqueta de disponibilidad del hero.
@@ -936,55 +936,61 @@ const CV = {
           en: "Education · IES Fernando Wirtz Suárez · 2026 – 2027"
         },
         tagline: {
-          gl: "Acabo de empezala e está en proceso. Mentres tanto, xa traballo con IA en produción en toVeriAI.",
-          es: "Acabo de empezarla y está en proceso. Mientras tanto, ya trabajo con IA en producción en toVeriAI.",
-          en: "I've just started it and it's in progress. Meanwhile, I already work with AI in production at toVeriAI."
+          gl: "Medio curso dentro: axentes con LangGraph e MCP, sistemas RAG, machine learning e clústeres de datos distribuídos.",
+          es: "Medio curso dentro: agentes con LangGraph y MCP, sistemas RAG, machine learning y clústeres de datos distribuidos.",
+          en: "Halfway through: agents with LangGraph and MCP, RAG systems, machine learning and distributed data clusters."
         },
         figures: [
-          { value: "2026–27", label: { gl: "curso en marcha", es: "curso en marcha", en: "course under way" } },
-          { value: "5", label: { gl: "LLMs xa en produción en toVeriAI", es: "LLMs ya en producción en toVeriAI", en: "LLMs already in production at toVeriAI" } },
-          { value: "v2", label: { gl: "de VeriAI, o meu modelo propio", es: "de VeriAI, mi modelo propio", en: "of VeriAI, my own model" } }
+          { value: "5", label: { gl: "materias de IA e Big Data", es: "asignaturas de IA y Big Data", en: "AI and Big Data subjects" } },
+          { value: "3", label: { gl: "nodos de Cassandra nun clúster con Docker", es: "nodos de Cassandra en un clúster con Docker", en: "Cassandra nodes in a Docker cluster" } },
+          { value: "14", label: { gl: "DataNodes de HDFS nunha práctica de integridade", es: "DataNodes de HDFS en una práctica de integridad", en: "HDFS DataNodes in an integrity lab" } }
         ],
         sections: [
           {
             id: "about",
             paragraphs: [
               {
-                gl: "Curso de especialización dual en Intelixencia Artificial e Big Data no IES Fernando Wirtz Suárez. Empecei no curso 2026-2027 e o programa está en marcha: irei completando esta páxina a medida que avance.",
-                es: "Curso de especialización dual en Inteligencia Artificial y Big Data en el IES Fernando Wirtz Suárez. Empecé en el curso 2026-2027 y el programa está en marcha: iré completando esta página a medida que avance.",
-                en: "Dual specialization course in Artificial Intelligence and Big Data at IES Fernando Wirtz Suárez. I started in the 2026-2027 academic year and the programme is under way: I'll keep this page updated as I progress."
+                gl: "Curso de especialización dual en Intelixencia Artificial e Big Data no IES Fernando Wirtz Suárez, 2026-2027. Combina a parte de IA (modelos, aprendizaxe automática e programación) coa de datos (análise, infraestrutura e bases de datos distribuídas).",
+                es: "Curso de especialización dual en Inteligencia Artificial y Big Data en el IES Fernando Wirtz Suárez, 2026-2027. Combina la parte de IA (modelos, aprendizaje automático y programación) con la de datos (análisis, infraestructura y bases de datos distribuidas).",
+                en: "Dual specialization course in Artificial Intelligence and Big Data at IES Fernando Wirtz Suárez, 2026-2027. It combines AI (models, machine learning and programming) with data (analysis, infrastructure and distributed databases)."
               },
               {
-                gl: "Non parto de cero: en toVeriAI xa integro cinco LLMs en produción e adestro en local VeriAI, o meu propio modelo.",
-                es: "No parto de cero: en toVeriAI ya integro cinco LLMs en producción y entreno en local VeriAI, mi propio modelo.",
-                en: "I'm not starting from scratch: at toVeriAI I already run five LLMs in production and train VeriAI, my own model, locally."
+                gl: "Lévoo ao lado de toVeriAI, onde xa integro cinco LLMs en produción e adestro en local VeriAI, o meu propio modelo.",
+                es: "Lo llevo a la par que toVeriAI, donde ya integro cinco LLMs en producción y entreno en local VeriAI, mi propio modelo.",
+                en: "I'm doing it alongside toVeriAI, where I already run five LLMs in production and train VeriAI, my own model, locally."
               }
             ]
           },
           {
-            id: "doing",
-            title: { gl: "O que xa fago con IA", es: "Lo que ya hago con IA", en: "What I already do with AI" },
+            id: "subjects",
+            title: { gl: "Materias", es: "Asignaturas", en: "Subjects" },
             list: [
-              {
-                gl: "Orquestar cinco provedores de LLM (Cerebras, Gemini, Mistral, SambaNova e Cloudflare) con cambio automático se un falla.",
-                es: "Orquestar cinco proveedores de LLM (Cerebras, Gemini, Mistral, SambaNova y Cloudflare) con cambio automático si uno falla.",
-                en: "Orchestrating five LLM providers (Cerebras, Gemini, Mistral, SambaNova and Cloudflare) with automatic failover."
-              },
-              {
-                gl: "Fine-tuning en local de VeriAI: a v2 sobre Qwen 2.5 7B e unha variante sobre Qwen 3.5 7B.",
-                es: "Fine-tuning en local de VeriAI: la v2 sobre Qwen 2.5 7B y una variante sobre Qwen 3.5 7B.",
-                en: "Local fine-tuning of VeriAI: v2 on Qwen 2.5 7B and a variant on Qwen 3.5 7B."
-              },
-              {
-                gl: "Xerar datasets de adestramento a partir das análises reais da plataforma.",
-                es: "Generar datasets de entrenamiento a partir de los análisis reales de la plataforma.",
-                en: "Building training datasets from the platform's real analyses."
-              },
-              {
-                gl: "Enxeñaría de prompts e modelos locais con Ollama.",
-                es: "Ingeniería de prompts y modelos locales con Ollama.",
-                en: "Prompt engineering and local models with Ollama."
-              }
+              { gl: "Modelos de Intelixencia Artificial: axentes, LLMs con ferramentas e sistemas RAG.", es: "Modelos de Inteligencia Artificial: agentes, LLMs con herramientas y sistemas RAG.", en: "Artificial Intelligence Models: agents, tool-using LLMs and RAG systems." },
+              { gl: "Sistemas de Aprendizaxe Automática: descenso do gradiente, embeddings, codificación de variables e avaliación de clasificadores.", es: "Sistemas de Aprendizaje Automático: descenso del gradiente, embeddings, codificación de variables y evaluación de clasificadores.", en: "Machine Learning Systems: gradient descent, embeddings, feature encoding and classifier evaluation." },
+              { gl: "Programación de Intelixencia Artificial: Hugging Face, Pandas e NumPy.", es: "Programación de Inteligencia Artificial: Hugging Face, Pandas y NumPy.", en: "AI Programming: Hugging Face, Pandas and NumPy." },
+              { gl: "Sistemas de Big Data: limpeza de datos e web scraping.", es: "Sistemas de Big Data: limpieza de datos y web scraping.", en: "Big Data Systems: data cleaning and web scraping." },
+              { gl: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamento de obxectos, teorema CAP, Cassandra e HDFS.", es: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamiento de objetos, teorema CAP, Cassandra y HDFS.", en: "Applied Big Data: PostgreSQL replication, MongoDB replica sets, object storage, the CAP theorem, Cassandra and HDFS." }
+            ]
+          },
+          {
+            id: "built",
+            title: { gl: "O que construín", es: "Lo que he construido", en: "What I've built" },
+            list: [
+              { gl: "Un sistema de axentes con LangGraph que xestiona arquivos a través dun servidor MCP propio: un enrutador reparte o traballo entre axentes de almacenamento, clasificación e consulta.", es: "Un sistema de agentes con LangGraph que gestiona archivos a través de un servidor MCP propio: un enrutador reparte el trabajo entre agentes de almacenamiento, clasificación y consulta.", en: "A LangGraph agent system that manages files through a custom MCP server: a router hands work to storage, classification and query agents." },
+              { gl: "Un RAG que responde preguntas sobre documentos propios (PDF, Word, texto) e cita a fonte, con embeddings BGE-M3 e ChromaDB.", es: "Un RAG que responde preguntas sobre documentos propios (PDF, Word, texto) y cita la fuente, con embeddings BGE-M3 y ChromaDB.", en: "A RAG system that answers questions over custom documents (PDF, Word, text) and cites its sources, using BGE-M3 embeddings and ChromaDB." },
+              { gl: "Un clasificador con scikit-learn para tarxetas de crédito: pipeline, curvas ROC e axuste do limiar para F1.", es: "Un clasificador con scikit-learn para tarjetas de crédito: pipeline, curvas ROC y ajuste del umbral para F1.", en: "A scikit-learn credit card classifier: pipeline, ROC curves and threshold tuning for F1." },
+              { gl: "Embeddings con Keras/TensorFlow sobre as viaxes dos taxis de Nova York.", es: "Embeddings con Keras/TensorFlow sobre los viajes de los taxis de Nueva York.", en: "Keras/TensorFlow embeddings on New York taxi trips." },
+              { gl: "Clasificación de tickets zero-shot con Hugging Face.", es: "Clasificación de tickets zero-shot con Hugging Face.", en: "Zero-shot ticket classification with Hugging Face." },
+              { gl: "Un clúster de Cassandra de tres nodos con Docker para un parque eólico, en grupo; a miña parte foi a de datos.", es: "Un clúster de Cassandra de tres nodos con Docker para un parque eólico, en grupo; mi parte fue la de datos.", en: "A three-node Cassandra cluster with Docker for a wind farm, as a team; I handled the data side." },
+              { gl: "Integridade de datos en HDFS: bloques, réplicas e sumas de verificación nun clúster de 14 DataNodes.", es: "Integridad de datos en HDFS: bloques, réplicas y sumas de verificación en un clúster de 14 DataNodes.", en: "Data integrity in HDFS: blocks, replicas and checksums on a 14-DataNode cluster." }
+            ]
+          },
+          {
+            id: "stack",
+            stack: [
+              { layer: { gl: "IA xenerativa", es: "IA generativa", en: "Generative AI" }, items: ["LangChain", "LangGraph", "MCP", "RAG", "ChromaDB", "Hugging Face", "Ollama"] },
+              { layer: { gl: "Machine learning", es: "Machine learning", en: "Machine learning" }, items: ["Python", "scikit-learn", "TensorFlow/Keras", "Pandas", "NumPy", "Jupyter"] },
+              { layer: { gl: "Datos", es: "Datos", en: "Data" }, items: ["Cassandra", "MongoDB", "PostgreSQL", "HDFS (Hadoop)", "Docker"] }
             ]
           },
           {
@@ -1110,19 +1116,23 @@ const CV = {
   skills: [
     { group: "Backend", items: ["JWT", "APIs REST", "JPA/Hibernate", "WebSockets", "RPG FREE (IBM i)"] },
     { group: "Frontend", items: ["Angular", "SCSS", "Vite"] },
-    { group: { gl: "Bases de datos", es: "Bases de datos", en: "Databases" }, items: ["MySQL", "DB2", "H2"] },
-    { group: { gl: "Probas", es: "Pruebas", en: "Testing" }, items: ["JUnit", "Mockito", "Postman"] },
     {
-      group: { gl: "Intelixencia Artificial", es: "Inteligencia Artificial", en: "Artificial Intelligence" },
+      group: { gl: "IA xenerativa", es: "IA generativa", en: "Generative AI" },
       items: [
-        "Python",
+        "LangChain", "LangGraph", "MCP", "RAG", "ChromaDB", "Hugging Face", "Ollama",
         { gl: "Fine-tuning de LLMs", es: "Fine-tuning de LLMs", en: "LLM fine-tuning" },
-        "Ollama",
-        "Qwen",
-        "Llama",
         { gl: "APIs de LLM (Gemini, Mistral…)", es: "APIs de LLM (Gemini, Mistral…)", en: "LLM APIs (Gemini, Mistral…)" }
       ]
     },
+    {
+      group: { gl: "Machine learning", es: "Machine learning", en: "Machine learning" },
+      items: ["Python", "scikit-learn", "TensorFlow/Keras", "Pandas", "NumPy", "Jupyter"]
+    },
+    {
+      group: { gl: "Datos e Big Data", es: "Datos y Big Data", en: "Data & Big Data" },
+      items: ["MySQL", "PostgreSQL", "MongoDB", "Cassandra", "HDFS (Hadoop)", "DB2", "H2"]
+    },
+    { group: { gl: "Probas", es: "Pruebas", en: "Testing" }, items: ["JUnit", "Mockito", "Postman"] },
     { group: { gl: "Automatización e despregamento", es: "Automatización y despliegue", en: "Automation & deployment" }, items: ["n8n", "Docker", "Vercel", "Git", "GitHub"] },
     {
       group: { gl: "Metodoloxía", es: "Metodología", en: "Methodology" },

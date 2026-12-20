@@ -669,3 +669,10 @@ strong, b { font-weight: 600; }
 
 /* Frase destacada: la serif condensada se apelmaza en párrafos largos; va en sans, más suelta */
 .letter .letter__lead, .pcard .letter .letter__lead, .phead__tagline { font: 500 clamp(19px, 2.2vw, 22px)/1.55 var(--sans); letter-spacing: -.005em; color: var(--title); }
+
+
+/* Recuadro final de las páginas interiores: texto claro sobre «mar abierto» */
+.cta h2 { color: #fff; }
+.cta p { color: #c5d3dc; }
+/* Nombres largos de habilidades: que partan en vez de cortarse */
+.tile span { min-width: 0; overflow-wrap: anywhere; }

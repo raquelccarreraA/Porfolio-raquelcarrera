@@ -413,7 +413,7 @@
 
   // ===== Páginas de detalle (proyectos y trayectoria) =====
 
-  const open = new Set(["about", "role", "decisions", "features", "related"]); // secciones desplegadas al entrar
+  const open = new Set(["about", "role", "decisions", "features", "related", "subjects", "built"]); // secciones desplegadas al entrar
   const trail = () => [...CV.experience, ...CV.education].filter((e) => e.slug && e.detail);
 
   function sectionTitle(s) {
