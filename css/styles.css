@@ -739,3 +739,9 @@ strong, b { font-weight: 600; }
   .letter-head { align-items: flex-start; }
   .letter__social { flex-direction: column; gap: 12px; padding: 18px; }
 }
+
+/* 19. Logos de empresa (chip blanco, igual en claro y oscuro) */
+.stage__logo { display: inline-flex; align-items: center; height: 44px; padding: 0 14px; background: #fff; border-radius: 12px; box-shadow: 0 1px 3px rgba(17,49,74,.08); }
+.stage__logo img { display: block; height: 24px; width: auto; }
+.phead__logo { display: flex; width: fit-content; align-items: center; padding: 8px 14px; margin-bottom: 16px; background: #fff; border-radius: 12px; box-shadow: 0 1px 3px rgba(17,49,74,.08); }
+.phead__logo img { display: block; height: 30px; width: auto; }

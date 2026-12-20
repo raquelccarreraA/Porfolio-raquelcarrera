@@ -369,7 +369,7 @@
       <li class="stage">
         <span class="stage__mark" aria-hidden="true">${esc(initials(g.org))}</span>
         <div class="stage__body">
-          <h3>${esc(g.org)}</h3>
+          <h3>${g.items[0].logo ? `<span class="stage__logo"><img src="${g.items[0].logo}" alt="${esc(g.org)}" loading="lazy"></span>` : esc(g.org)}</h3>
           ${g.items.map((i) => `
           <div class="stage__item${g.items.length > 1 ? " stage__item--dot" : ""}">
             <p class="stage__role">${esc(t(i.title))}</p>
@@ -475,7 +475,7 @@
     }
     const e = trail().find((x) => x.slug === slug);
     // Una entrada de trayectoria toma su nombre de title y su detalle de detail.
-    const asItem = (x) => x && { name: x.detail.name || x.title, ...x.detail, slug: x.slug };
+    const asItem = (x) => x && { name: x.detail.name || x.title, ...x.detail, slug: x.slug, logo: x.logo };
     return { item: asItem(e), list: trail().map(asItem), url: (x) => trailUrl(x.slug), back: [homeUrl("#trayectoria"), ui().backTrail] };
   }
 
@@ -505,6 +505,7 @@
         <div class="container phead__grid${p.cover ? "" : " phead__grid--solo"}">
           <div>
             <a class="phead__back" href="${back[0]}">${icon("back")} ${esc(back[1])}</a>
+            ${p.logo ? `<span class="phead__logo"><img src="${p.logo}" alt="${esc(name)}"></span>` : ""}
             <p class="eyebrow">${esc(t(p.kind))}</p>
             <h1>${p.icon ? `<img src="${p.icon}" alt="" class="phead__icon">` : ""}${esc(name)}</h1>
             <p class="phead__tagline">${esc(t(p.tagline))}</p>

@@ -781,6 +781,7 @@ const CV = {
       title: { gl: "Desenvolvedora full stack", es: "Desarrolladora full stack", en: "Full stack developer" },
       slug: "seidor",
       org: "Seidor",
+      logo: "assets/logos/seidor.png",
       tags: ["React", "Java", "Spring Security", "APIs REST", "RPG FREE", "DB2", "n8n"],
       points: {
         gl: [
