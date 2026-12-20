@@ -713,3 +713,29 @@ strong, b { font-weight: 600; }
 /* ===== 17. Tema oscuro: piezas que usaban «bruma» clara ===== */
 [data-theme="dark"] .skills__group--core .tile { background: #17374b; border-color: #24506a; color: var(--ink); }
 [data-theme="dark"] .stage__mark { background: #17374b; color: var(--accent); }
+
+/* ===== 18. Página de presentación ===== */
+.container--narrow { width: min(860px, 100% - 48px); margin-inline: auto; }
+.phead--letter { padding-bottom: clamp(32px, 5vw, 56px); }
+.letter-head { display: flex; align-items: center; gap: clamp(18px, 3vw, 28px); }
+.letter-head__photo { width: clamp(88px, 12vw, 120px); aspect-ratio: 1; object-fit: cover; border-radius: 24px; box-shadow: 0 0 0 1px var(--line-2), 0 18px 34px -22px rgba(17, 49, 74, .5); flex: none; }
+.letter-head h1 { font-size: clamp(38px, 5.4vw, 60px); line-height: 1.02; }
+.letter-head .eyebrow { margin-bottom: 8px; }
+.letter-head__who { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
+.letter--full { max-width: none; }
+.letter__cards { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.letter__cards li { display: flex; flex-direction: column; gap: 8px; padding: 20px; border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); }
+.letter__cards h3, .letter__social h3 { margin: 2px 0 0; font: 400 23px/1.15 var(--serif); color: var(--title); }
+.letter .letter__cards p, .letter .letter__social p { margin: 0; font-size: 15px; color: var(--text); }
+.letter__icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-s); background: var(--bruma); color: var(--mar); flex: none; }
+[data-theme="dark"] .letter__icon { background: #17374b; color: var(--accent); }
+.letter__icon .icon { width: 20px; height: 20px; }
+.letter__social { display: flex; gap: 16px; align-items: flex-start; margin: 26px 0 0; padding: 22px; border-radius: var(--radius-s); background: color-mix(in srgb, var(--faro) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--faro) 35%, var(--line)); }
+.letter__social .letter__icon { background: color-mix(in srgb, var(--faro) 22%, transparent); color: #8a5a1a; }
+[data-theme="dark"] .letter__social .letter__icon { color: var(--accent-2); }
+.letter__social h3 { margin-bottom: 6px; }
+.letter .letter__sign { margin: 30px 0 0 !important; font: italic 400 30px var(--serif); color: var(--title) !important; }
+@media (max-width: 820px) {
+  .letter-head { align-items: flex-start; }
+  .letter__social { flex-direction: column; gap: 12px; padding: 18px; }
+}

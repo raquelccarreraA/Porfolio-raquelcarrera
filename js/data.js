@@ -87,49 +87,57 @@ const CV = {
   },
 
   // Presentación completa (presentacion/): se enlaza desde «Sobre mí».
+  // title y place van en la cabecera; lead e intro abren la carta; points son tarjetas con icono;
+  // social es el bloque destacado del final.
   presentation: {
-    intro: [
-      {
-        gl: "Desenvolvedora Full Stack (Java · Spring Boot · React) con experiencia na modernización de aplicacións de xestión en Seidor e formación sólida en Desenvolvemento de Aplicacións Web (DAW). Na actualidade amplío coñecementos cunha especialización en Intelixencia Artificial e Big Data.",
-        es: "Desarrolladora Full Stack (Java · Spring Boot · React) con experiencia en la modernización de aplicaciones de gestión en Seidor y formación sólida en Desarrollo de Aplicaciones Web (DAW). Actualmente amplío conocimientos con una especialización en Inteligencia Artificial y Big Data.",
-        en: "Full Stack Developer (Java · Spring Boot · React) with experience modernizing business applications at Seidor and a solid background in Web Application Development. I'm currently expanding my skills with a specialization in Artificial Intelligence and Big Data."
-      },
-      {
-        gl: "O meu perfil combina o desenvolvemento web moderno coa comprensión de sistemas herdados e arquitecturas complexas:",
-        es: "Mi perfil combina el desarrollo web moderno con la comprensión de sistemas heredados y arquitecturas complejas:",
-        en: "My profile combines modern web development with an understanding of legacy systems and complex architectures:"
-      }
-    ],
+    title: { gl: "Un pouco máis sobre min", es: "Un poco más sobre mí", en: "A bit more about me" },
+    place: { gl: "A Coruña, Galicia", es: "A Coruña, Galicia", en: "A Coruña, Galicia, Spain" },
+    lead: {
+      gl: "Son desenvolvedora full stack con base en Java: constrúo backends con Spring Boot e Spring Security e conécteos con interfaces en React. Formeime en Desenvolvemento de Aplicacións Web e agora curso a especialización en Intelixencia Artificial e Big Data.",
+      es: "Soy desarrolladora full stack con base en Java: construyo backends con Spring Boot y Spring Security y los conecto con interfaces en React. Me formé en Desarrollo de Aplicaciones Web y ahora curso la especialización en Inteligencia Artificial y Big Data.",
+      en: "I'm a full stack developer with a Java foundation: I build back ends with Spring Boot and Spring Security and connect them to React interfaces. I trained in Web Application Development and I'm now taking the Artificial Intelligence and Big Data specialization."
+    },
+    intro: {
+      gl: "O meu perfil combina o desenvolvemento web moderno coa comprensión de sistemas herdados e arquitecturas complexas.",
+      es: "Mi perfil combina el desarrollo web moderno con la comprensión de sistemas heredados y arquitecturas complejas.",
+      en: "My profile combines modern web development with an understanding of legacy systems and complex architectures."
+    },
     points: [
       {
-        title: { gl: "Backend e modernización", es: "Backend y modernización", en: "Backend and modernization" },
+        icon: "server",
+        title: { gl: "Backend", es: "Backend", en: "Back end" },
         text: {
-          gl: "Desenvolvemento con Java, Spring Boot, Spring Security/JWT, APIs REST e probas con JUnit e Mockito. En Seidor traballei sobre IBM i (AS/400) con RPG FREE e SQL embebido, en tarefas de mantemento, migración e exposición de datos mediante servizos REST.",
-          es: "Desarrollo con Java, Spring Boot, Spring Security/JWT, APIs REST y pruebas con JUnit y Mockito. En Seidor trabajé sobre IBM i (AS/400) con RPG FREE y SQL embebido, en tareas de mantenimiento, migración y exposición de datos mediante servicios REST.",
-          en: "Development with Java, Spring Boot, Spring Security/JWT, REST APIs and testing with JUnit and Mockito. At Seidor I worked on IBM i (AS/400) with RPG FREE and embedded SQL, on maintenance, migration and exposing data through REST services."
+          gl: "Java, Spring Boot, Spring Security/JWT e APIs REST, con probas en JUnit e Mockito. En Seidor traballei na migración dun sistema legacy IBM i: RPG FREE, SQL embebido sobre DB2 e servizos REST para React.",
+          es: "Java, Spring Boot, Spring Security/JWT y APIs REST, con pruebas en JUnit y Mockito. En Seidor trabajé en la migración de un sistema legacy IBM i: RPG FREE, SQL embebido sobre DB2 y servicios REST para React.",
+          en: "Java, Spring Boot, Spring Security/JWT and REST APIs, tested with JUnit and Mockito. At Seidor I worked on migrating a legacy IBM i system: RPG FREE, embedded SQL on DB2 and REST services for React."
         }
       },
       {
+        icon: "layout",
         title: { gl: "Frontend e proxectos propios", es: "Frontend y proyectos propios", en: "Front end and own projects" },
         text: {
-          gl: "Desenvolvemento con React, incluída a modernización de interfaces green-screen a aplicacións web. Construín toVeriAI, unha plataforma en produción que avalía a credibilidade de novas con IA multimodal, e ArgaQuest, unha plataforma educativa desenvolvida en equipo e gañadora do primeiro premio de Innovación Educativa da Xunta (Plan Proxecta), asumindo o ciclo de vida completo das aplicacións, do deseño ao despregamento.",
-          es: "Desarrollo con React, incluida la modernización de interfaces green-screen a aplicaciones web. He construido toVeriAI, una plataforma en producción que evalúa la credibilidad de noticias con IA multimodal, y ArgaQuest, una plataforma educativa desarrollada en equipo y ganadora del primer premio de Innovación Educativa de la Xunta (Plan Proxecta), asumiendo el ciclo de vida completo de las aplicaciones, del diseño al despliegue.",
-          en: "Development with React, including modernizing green-screen interfaces into web applications. I built toVeriAI, a live platform that assesses news credibility with multimodal AI, and ArgaQuest, an educational platform built as a team that won the Xunta de Galicia's first prize for Educational Innovation (Plan Proxecta), owning the full application lifecycle, from design to deployment."
+          gl: "React en Seidor e nos meus proxectos. Creei toVeriAI, unha plataforma con IA en produción que avalía a credibilidade das novas, e en ArgaQuest, primeiro premio de Innovación Educativa da Xunta, fun Project Manager e desenvolvedora frontend.",
+          es: "React en Seidor y en mis proyectos. Creé toVeriAI, una plataforma con IA en producción que evalúa la credibilidad de las noticias, y en ArgaQuest, primer premio de Innovación Educativa de la Xunta, fui Project Manager y desarrolladora frontend.",
+          en: "React at Seidor and in my own projects. I created toVeriAI, a live AI platform that assesses news credibility, and on ArgaQuest, winner of the Xunta de Galicia's first prize for Educational Innovation, I was Project Manager and front-end developer."
         }
       },
       {
-        title: { gl: "Bases de datos e ferramentas", es: "Bases de datos y herramientas", en: "Databases and tools" },
+        icon: "database",
+        title: { gl: "Datos, IA e ferramentas", es: "Datos, IA y herramientas", en: "Data, AI and tools" },
         text: {
-          gl: "MySQL, SQL, Docker, Git/GitHub e metodoloxías áxiles (Scrum).",
-          es: "MySQL, SQL, Docker, Git/GitHub y metodologías ágiles (Scrum).",
-          en: "MySQL, SQL, Docker, Git/GitHub and agile methodologies (Scrum)."
+          gl: "MySQL, DB2, Docker, Git/GitHub, n8n e Scrum. En toVeriAI integro cinco LLMs e adestro un modelo propio; na especialización amplío con axentes, RAG e Big Data.",
+          es: "MySQL, DB2, Docker, Git/GitHub, n8n y Scrum. En toVeriAI integro cinco LLMs y entreno un modelo propio; en la especialización amplío con agentes, RAG y Big Data.",
+          en: "MySQL, DB2, Docker, Git/GitHub, n8n and Scrum. At toVeriAI I run five LLMs and train my own model; in the specialization I'm adding agents, RAG and Big Data."
         }
       }
     ],
-    closing: {
-      gl: "O meu grao en Educación Social achégame comunicación, empatía, resolución de conflitos e un alto sentido da responsabilidade no traballo en equipo.",
-      es: "Mi grado en Educación Social me aporta comunicación, empatía, resolución de conflictos y un alto sentido de la responsabilidad en el trabajo en equipo.",
-      en: "My degree in Social Education gives me communication skills, empathy, conflict resolution and a strong sense of responsibility in teamwork."
+    social: {
+      title: { gl: "O que me achega a Educación Social", es: "Lo que me aporta la Educación Social", en: "What Social Education gives me" },
+      text: {
+        gl: "Antes de programar formeime en Educación Social. De aí vénme querer entender para quen constrúo e coidar a comunicación co equipo: escoitar, explicar, resolver conflitos e responsabilizarme do que entrego.",
+        es: "Antes de programar me formé en Educación Social. De ahí me viene querer entender para quién construyo y cuidar la comunicación con el equipo: escuchar, explicar, resolver conflictos y responsabilizarme de lo que entrego.",
+        en: "Before programming I trained in Social Education. That's where my wish to understand who I'm building for comes from, along with caring about team communication: listening, explaining, resolving conflicts and owning what I deliver."
+      }
     }
   },
 
