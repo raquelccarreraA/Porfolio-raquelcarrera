@@ -2,6 +2,8 @@
 
 # Raquel Comesaña Carrera
 
+🔗 **https://raquelccarreraa.github.io/Porfolio-raquelcarrera/**
+
 **Desarrolladora Full Stack · Java · Spring Boot · React**
 
 *Llevo ideas de la libreta a producción: del backend en Java a la interfaz en React, y ahora también con IA.*
