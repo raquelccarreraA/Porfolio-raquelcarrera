@@ -942,8 +942,8 @@ const CV = {
         },
         figures: [
           { value: "5", label: { gl: "materias de IA e Big Data", es: "asignaturas de IA y Big Data", en: "AI and Big Data subjects" } },
-          { value: "3", label: { gl: "nodos de Cassandra nun clúster con Docker", es: "nodos de Cassandra en un clúster con Docker", en: "Cassandra nodes in a Docker cluster" } },
-          { value: "14", label: { gl: "DataNodes de HDFS nunha práctica de integridade", es: "DataNodes de HDFS en una práctica de integridad", en: "HDFS DataNodes in an integrity lab" } }
+          { value: "Dual", label: { gl: "formación no centro e en empresa", es: "formación en el centro y en empresa", en: "training at school and at a company" } },
+          { value: "5", label: { gl: "LLMs xa en produción en toVeriAI", es: "LLMs ya en producción en toVeriAI", en: "LLMs already in production at toVeriAI" } }
         ],
         sections: [
           {
@@ -970,19 +970,6 @@ const CV = {
               { gl: "Programación de Intelixencia Artificial: Hugging Face, Pandas e NumPy.", es: "Programación de Inteligencia Artificial: Hugging Face, Pandas y NumPy.", en: "AI Programming: Hugging Face, Pandas and NumPy." },
               { gl: "Sistemas de Big Data: limpeza de datos e web scraping.", es: "Sistemas de Big Data: limpieza de datos y web scraping.", en: "Big Data Systems: data cleaning and web scraping." },
               { gl: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamento de obxectos, teorema CAP, Cassandra e HDFS.", es: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamiento de objetos, teorema CAP, Cassandra y HDFS.", en: "Applied Big Data: PostgreSQL replication, MongoDB replica sets, object storage, the CAP theorem, Cassandra and HDFS." }
-            ]
-          },
-          {
-            id: "built",
-            title: { gl: "O que construín", es: "Lo que he construido", en: "What I've built" },
-            list: [
-              { gl: "Un sistema de axentes con LangGraph que xestiona arquivos a través dun servidor MCP propio: un enrutador reparte o traballo entre axentes de almacenamento, clasificación e consulta.", es: "Un sistema de agentes con LangGraph que gestiona archivos a través de un servidor MCP propio: un enrutador reparte el trabajo entre agentes de almacenamiento, clasificación y consulta.", en: "A LangGraph agent system that manages files through a custom MCP server: a router hands work to storage, classification and query agents." },
-              { gl: "Un RAG que responde preguntas sobre documentos propios (PDF, Word, texto) e cita a fonte, con embeddings BGE-M3 e ChromaDB.", es: "Un RAG que responde preguntas sobre documentos propios (PDF, Word, texto) y cita la fuente, con embeddings BGE-M3 y ChromaDB.", en: "A RAG system that answers questions over custom documents (PDF, Word, text) and cites its sources, using BGE-M3 embeddings and ChromaDB." },
-              { gl: "Un clasificador con scikit-learn para tarxetas de crédito: pipeline, curvas ROC e axuste do limiar para F1.", es: "Un clasificador con scikit-learn para tarjetas de crédito: pipeline, curvas ROC y ajuste del umbral para F1.", en: "A scikit-learn credit card classifier: pipeline, ROC curves and threshold tuning for F1." },
-              { gl: "Embeddings con Keras/TensorFlow sobre as viaxes dos taxis de Nova York.", es: "Embeddings con Keras/TensorFlow sobre los viajes de los taxis de Nueva York.", en: "Keras/TensorFlow embeddings on New York taxi trips." },
-              { gl: "Clasificación de tickets zero-shot con Hugging Face.", es: "Clasificación de tickets zero-shot con Hugging Face.", en: "Zero-shot ticket classification with Hugging Face." },
-              { gl: "Un clúster de Cassandra de tres nodos con Docker para un parque eólico, en grupo; a miña parte foi a de datos.", es: "Un clúster de Cassandra de tres nodos con Docker para un parque eólico, en grupo; mi parte fue la de datos.", en: "A three-node Cassandra cluster with Docker for a wind farm, as a team; I handled the data side." },
-              { gl: "Integridade de datos en HDFS: bloques, réplicas e sumas de verificación nun clúster de 14 DataNodes.", es: "Integridad de datos en HDFS: bloques, réplicas y sumas de verificación en un clúster de 14 DataNodes.", en: "Data integrity in HDFS: blocks, replicas and checksums on a 14-DataNode cluster." }
             ]
           },
           {
