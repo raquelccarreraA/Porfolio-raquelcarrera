@@ -936,9 +936,9 @@ const CV = {
           en: "Education · IES Fernando Wirtz Suárez · 2026 – 2027"
         },
         tagline: {
-          gl: "Medio curso dentro: axentes con LangGraph e MCP, sistemas RAG, machine learning e clústeres de datos distribuídos.",
-          es: "Medio curso dentro: agentes con LangGraph y MCP, sistemas RAG, machine learning y clústeres de datos distribuidos.",
-          en: "Halfway through: agents with LangGraph and MCP, RAG systems, machine learning and distributed data clusters."
+          gl: "Medio curso dentro: axentes con LangGraph e MCP, sistemas RAG, machine learning, pipelines de datos e sistemas distribuídos.",
+          es: "Medio curso dentro: agentes con LangGraph y MCP, sistemas RAG, machine learning, pipelines de datos y sistemas distribuidos.",
+          en: "Halfway through: agents with LangGraph and MCP, RAG systems, machine learning, data pipelines and distributed systems."
         },
         figures: [
           { value: "5", label: { gl: "materias de IA e Big Data", es: "asignaturas de IA y Big Data", en: "AI and Big Data subjects" } },
@@ -968,8 +968,16 @@ const CV = {
               { gl: "Modelos de Intelixencia Artificial: axentes, LLMs con ferramentas e sistemas RAG.", es: "Modelos de Inteligencia Artificial: agentes, LLMs con herramientas y sistemas RAG.", en: "Artificial Intelligence Models: agents, tool-using LLMs and RAG systems." },
               { gl: "Sistemas de Aprendizaxe Automática: descenso do gradiente, embeddings, codificación de variables e avaliación de clasificadores.", es: "Sistemas de Aprendizaje Automático: descenso del gradiente, embeddings, codificación de variables y evaluación de clasificadores.", en: "Machine Learning Systems: gradient descent, embeddings, feature encoding and classifier evaluation." },
               { gl: "Programación de Intelixencia Artificial: Hugging Face, Pandas e NumPy.", es: "Programación de Inteligencia Artificial: Hugging Face, Pandas y NumPy.", en: "AI Programming: Hugging Face, Pandas and NumPy." },
-              { gl: "Sistemas de Big Data: limpeza de datos e web scraping.", es: "Sistemas de Big Data: limpieza de datos y web scraping.", en: "Big Data Systems: data cleaning and web scraping." },
-              { gl: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamento de obxectos, teorema CAP, Cassandra e HDFS.", es: "Big Data Aplicado: replicación en PostgreSQL, replica set de MongoDB, almacenamiento de objetos, teorema CAP, Cassandra y HDFS.", en: "Applied Big Data: PostgreSQL replication, MongoDB replica sets, object storage, the CAP theorem, Cassandra and HDFS." }
+              {
+                gl: "Sistemas de Big Data: pipelines de datos con Pandas (descarga, limpeza, análise, gráficas e carga en PostgreSQL), web scraping responsable, integración de fontes e protección de datos persoais (pseudonimización con HMAC e anonimización).",
+                es: "Sistemas de Big Data: pipelines de datos con Pandas (descarga, limpieza, análisis, gráficas y carga en PostgreSQL), web scraping responsable, integración de fuentes y protección de datos personales (seudonimización con HMAC y anonimización).",
+                en: "Big Data Systems: data pipelines with Pandas (ingestion, cleaning, analysis, charts and loading into PostgreSQL), responsible web scraping, source integration and personal data protection (HMAC pseudonymization and anonymization)."
+              },
+              {
+                gl: "Big Data Aplicado: infraestrutura de datos distribuída con Docker Compose. Copias e replicación en PostgreSQL (WAL, RPO/RTO, failover), Redis con Sentinel, replica set de MongoDB, almacenamento de obxectos S3 con Garage, teorema CAP e Cassandra, e HDFS (bloques, réplicas e checksums).",
+                es: "Big Data Aplicado: infraestructura de datos distribuida con Docker Compose. Copias y replicación en PostgreSQL (WAL, RPO/RTO, failover), Redis con Sentinel, replica set de MongoDB, almacenamiento de objetos S3 con Garage, teorema CAP y Cassandra, y HDFS (bloques, réplicas y checksums).",
+                en: "Applied Big Data: distributed data infrastructure with Docker Compose. PostgreSQL backups and replication (WAL, RPO/RTO, failover), Redis with Sentinel, MongoDB replica sets, S3 object storage with Garage, the CAP theorem and Cassandra, and HDFS (blocks, replicas and checksums)."
+              }
             ]
           },
           {
@@ -977,7 +985,8 @@ const CV = {
             stack: [
               { layer: { gl: "IA xenerativa", es: "IA generativa", en: "Generative AI" }, items: ["LangChain", "LangGraph", "MCP", "RAG", "ChromaDB", "Hugging Face", "Ollama"] },
               { layer: { gl: "Machine learning", es: "Machine learning", en: "Machine learning" }, items: ["Python", "scikit-learn", "TensorFlow/Keras", "Pandas", "NumPy", "Jupyter"] },
-              { layer: { gl: "Datos", es: "Datos", en: "Data" }, items: ["Cassandra", "MongoDB", "PostgreSQL", "HDFS (Hadoop)", "Docker"] }
+              { layer: { gl: "Análise de datos", es: "Análisis de datos", en: "Data analysis" }, items: ["Pandas", "Web scraping", "PostgreSQL"] },
+              { layer: { gl: "Sistemas distribuídos", es: "Sistemas distribuidos", en: "Distributed systems" }, items: ["PostgreSQL", "Redis", "MongoDB", "Cassandra", "S3 (Garage)", "HDFS (Hadoop)", "Docker"] }
             ]
           },
           {
@@ -1117,7 +1126,7 @@ const CV = {
     },
     {
       group: { gl: "Datos e Big Data", es: "Datos y Big Data", en: "Data & Big Data" },
-      items: ["MySQL", "PostgreSQL", "MongoDB", "Cassandra", "HDFS (Hadoop)", "DB2", "H2"]
+      items: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Cassandra", "HDFS (Hadoop)", "S3 (Garage)", "Web scraping", "DB2", "H2"]
     },
     { group: { gl: "Probas", es: "Pruebas", en: "Testing" }, items: ["JUnit", "Mockito", "Postman"] },
     { group: { gl: "Automatización e despregamento", es: "Automatización y despliegue", en: "Automation & deployment" }, items: ["n8n", "Docker", "Vercel", "Git", "GitHub"] },
