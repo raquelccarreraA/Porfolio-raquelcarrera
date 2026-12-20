@@ -1112,21 +1112,15 @@ const CV = {
   skills: [
     { group: "Backend", items: ["JWT", "APIs REST", "JPA/Hibernate", "WebSockets", "RPG FREE (IBM i)"] },
     { group: "Frontend", items: ["Angular", "SCSS", "Vite"] },
+    { group: { gl: "Bases de datos", es: "Bases de datos", en: "Databases" }, items: ["MySQL", "DB2", "H2"] },
     {
-      group: { gl: "IA xenerativa", es: "IA generativa", en: "Generative AI" },
+      group: { gl: "Intelixencia Artificial", es: "Inteligencia Artificial", en: "Artificial Intelligence" },
       items: [
-        "LangChain", "LangGraph", "MCP", "RAG", "ChromaDB", "Hugging Face", "Ollama",
+        "Python",
+        "Ollama",
         { gl: "Fine-tuning de LLMs", es: "Fine-tuning de LLMs", en: "LLM fine-tuning" },
         { gl: "APIs de LLM (Gemini, Mistral…)", es: "APIs de LLM (Gemini, Mistral…)", en: "LLM APIs (Gemini, Mistral…)" }
       ]
-    },
-    {
-      group: { gl: "Machine learning", es: "Machine learning", en: "Machine learning" },
-      items: ["Python", "scikit-learn", "TensorFlow/Keras", "Pandas", "NumPy", "Jupyter"]
-    },
-    {
-      group: { gl: "Datos e Big Data", es: "Datos y Big Data", en: "Data & Big Data" },
-      items: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Cassandra", "HDFS (Hadoop)", "S3 (Garage)", "Web scraping", "DB2", "H2"]
     },
     { group: { gl: "Probas", es: "Pruebas", en: "Testing" }, items: ["JUnit", "Mockito", "Postman"] },
     { group: { gl: "Automatización e despregamento", es: "Automatización y despliegue", en: "Automation & deployment" }, items: ["n8n", "Docker", "Vercel", "Git", "GitHub"] },

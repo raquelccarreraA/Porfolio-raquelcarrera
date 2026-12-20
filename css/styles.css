@@ -675,4 +675,4 @@ strong, b { font-weight: 600; }
 .cta h2 { color: #fff; }
 .cta p { color: #c5d3dc; }
 /* Nombres largos de habilidades: que partan en vez de cortarse */
-.tile span { min-width: 0; overflow-wrap: anywhere; }
+.tile span { min-width: 0; overflow-wrap: break-word; }

@@ -397,7 +397,8 @@
     const mark = logo
       ? `<svg class="tile__logo${logo.dark ? " tech__logo--dark" : ""}" viewBox="0 0 24 24" aria-hidden="true"><path fill="${logo.c}" d="${logo.d}"/></svg>`
       : lineIcon(item, "tile__logo");
-    return `<li class="tile">${mark}<span>${esc(name)}</span></li>`;
+    // <wbr> tras la barra: «JPA/Hibernate» o «TensorFlow/Keras» parten por ahí, no a mitad de palabra.
+    return `<li class="tile">${mark}<span>${esc(name).replace(/\//g, "/<wbr>")}</span></li>`;
   }
   const skillGroup = (title, items, extra = "") => `
       <div class="skills__group${extra}">
