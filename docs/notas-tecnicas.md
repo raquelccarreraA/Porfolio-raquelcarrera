@@ -85,6 +85,10 @@ assets/               Foto, capturas, logo de Galivelop y fuentes (licencia OFL)
 docs/                 Capturas del README y estas notas
 ```
 
+### Vista previa al compartir
+
+Cada página tiene su imagen para cuando se comparte el enlace (LinkedIn, WhatsApp…) en `assets/og/<página>.jpg`, de 1200×630: `portada`, `presentacion` y una por proyecto o etapa con su `slug`. El título y la descripción salen de `data.js` al generar las páginas. Si una página nueva no tiene imagen, usa la de la portada.
+
 ## Más detalles
 
 <details>

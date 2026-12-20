@@ -21,6 +21,12 @@ const LIGHTBOX = `
   </dialog>
 `;
 
+// Título, descripción e imagen para la vista previa al compartir el enlace (en castellano).
+// La imagen es assets/og/<og>.jpg; si no existe, se usa la de la portada.
+const es = (v) => (v && typeof v === "object" ? v.es : v);
+const attr = (v) => String(v).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const ogImage = (name) => (fs.existsSync(path.join(root, "assets/og", name + ".jpg")) ? name : "portada");
+
 function write(dir, opts) {
   const depth = dir.split("/").length;
   const html = template
@@ -31,6 +37,9 @@ function write(dir, opts) {
     .replaceAll("{{MAIN}}", opts.main)
     .replaceAll("{{NOSCRIPT}}", opts.noscript)
     .replaceAll("{{LIGHTBOX}}", opts.lightbox ? LIGHTBOX : "")
+    .replaceAll("{{TITLE}}", attr(`${opts.title} · ${CV.name}`))
+    .replaceAll("{{DESC}}", attr(opts.desc))
+    .replaceAll("{{OG}}", ogImage(opts.og))
     .replaceAll("{{V}}", version);
   fs.mkdirSync(path.join(root, dir), { recursive: true });
   fs.writeFileSync(path.join(root, dir, "index.html"), html);
@@ -43,14 +52,17 @@ function write(dir, opts) {
 const done = [
   ...CV.projects.map((p) => write(`proyectos/${p.slug}`, {
     page: "project", slug: p.slug, main: "project-page", lightbox: true,
+    title: p.name, desc: es(p.summary), og: p.slug,
     noscript: "Activa JavaScript para ver el proyecto · Enable JavaScript to see the project."
   })),
   ...[...CV.experience, ...CV.education].filter((e) => e.slug && e.detail).map((e) => write(`trayectoria/${e.slug}`, {
     page: "trail", slug: e.slug, main: "project-page", lightbox: true,
+    title: es(e.detail.name || e.title), desc: es(e.detail.tagline), og: e.slug,
     noscript: "Activa JavaScript para ver el detalle · Enable JavaScript to see the details."
   })),
   write("presentacion", {
     page: "letter", main: "letter-page",
+    title: es(CV.presentation.title), desc: es(CV.presentation.lead), og: "presentacion",
     noscript: "Activa JavaScript para ver la presentación · Enable JavaScript to see the introduction."
   })
 ];
